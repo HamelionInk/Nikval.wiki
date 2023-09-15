@@ -22,6 +22,6 @@
 * docker push <Имя пользователя>/<Название образа> - загрузить в Docker Hub пользователя
 
 Команды управления Docker-compose:
-docker-compose up - запустить описанные контейнеры
-docker-compose down - остановить описанные контейнеры
+* docker-compose up - запустить описанные контейнеры
+* docker-compose down - остановить описанные контейнеры
 
