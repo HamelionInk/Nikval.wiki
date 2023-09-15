@@ -25,3 +25,7 @@
 * docker-compose up - запустить описанные контейнеры
 * docker-compose down - остановить описанные контейнеры
 
+Команды управления Postgresql:
+* systemctl enable postgresql - автоматический запуск postgresql при загрузки системы
+* systemctl start postgresql - запустить postgresql
+
