@@ -21,3 +21,7 @@
 * docker tag <Имя пользователя локально>/ubuntu-nodejs <Имя пользователя Docker Hub>/ubuntu-nodejs - если имя пользователя локально и в Docker Hub отличаются
 * docker push <Имя пользователя>/<Название образа> - загрузить в Docker Hub пользователя
 
+Команды управления Docker-compose:
+docker-compose up - запустить описанные контейнеры
+docker-compose down - остановить описанные контейнеры
+
