@@ -1,11 +1,3 @@
-Команды управления Nginx:
-* systemctl stop nginx - остановить веб-сервер 
-* systemctl start nginx - запустить остановленный веб-сервер 
-* systemctl restart nginx - остановить и снова запустить службу 
-* systemctl reload nginx - перезагрузка без отключения соединения 
-* systemctl disable nginx - отключить автоматический запуск при загрузки сервера 
-* systemctl enable nginx - включить автоматический запуск при загрузки сервера
-
 Команды управления Docker:
 * docker search <Название образа> - найти образ в Docker Hub
 * docker pull <Название образа> - загрузить образ из Docker Hub
@@ -24,8 +16,4 @@
 Команды управления Docker-compose:
 * docker-compose up - запустить описанные контейнеры
 * docker-compose down - остановить описанные контейнеры
-
-Команды управления Postgresql:
-* systemctl enable postgresql - автоматический запуск postgresql при загрузки системы
-* systemctl start postgresql - запустить postgresql
 
