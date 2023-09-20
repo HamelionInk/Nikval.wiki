@@ -1,9 +1,0 @@
-Установленные компоненты:
-* GIT
-* DOCKER
-* DOCKER-COMPOSE
-* TRAEFIK
-* PORTAINER
-* VIM
-* MC
-* KEYCLOAK
